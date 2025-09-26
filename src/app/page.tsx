@@ -25,7 +25,7 @@ import { useEffect, useRef } from "react";
 import { useToast } from "@/hooks/use-toast";
 import { ResultsPieChart } from "@/components/results-pie-chart";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
-import { Bot, CalendarDays, Landmark, Loader2, Percent, PiggyBank, Sparkles, Target } from "lucide-react";
+import { IndianRupee, CalendarDays, Landmark, Loader2, Percent, PiggyBank, Sparkles, Target } from "lucide-react";
 
 const initialState: FormState = {};
 
@@ -164,7 +164,7 @@ export default function Home() {
                <Card className="w-full min-h-[500px] flex flex-col items-center justify-center text-center p-8">
                 <CardHeader>
                   <div className="mx-auto bg-secondary p-4 rounded-full">
-                    <Bot className="h-12 w-12 text-muted-foreground" />
+                    <IndianRupee className="h-12 w-12 text-muted-foreground" />
                   </div>
                   <CardTitle className="mt-4">Your Results Await</CardTitle>
                 </CardHeader>
